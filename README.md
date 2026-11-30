@@ -1,4 +1,2 @@
 # Belajar GIT
-
-Belajar GIT adalah project untuk saya belajar GIT yey cihuyyy sukses
-
+Belajar GIT adalah project untuk saya belajar GIT
